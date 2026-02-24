@@ -1,0 +1,45 @@
+{
+  "groq_api_key": "YOUR_GROQ_API_KEY_HERE",
+  "profile": {
+    "name": "Your Name",
+    "email": "your.email@example.com",
+    "experience_years": 4.5,
+    "skills": [
+      "Python", "JavaScript", "DevOps", "CI/CD", "Docker", "Kubernetes",
+      "AWS", "Azure", "GCP", "Terraform", "Jenkins", "GitLab CI",
+      "GenAI", "Amazon Bedrock", "Machine Learning", "LangChain"
+    ],
+    "preferred_roles": [
+      "DevOps Engineer",
+      "AI/ML Engineer", 
+      "Cloud Engineer",
+      "GenAI Engineer"
+    ],
+    "preferred_locations": [
+      "Chennai",
+      "Coimbatore",
+      "Bengaluru",
+      "Hyderabad"
+    ],
+    "salary_expectation": "13 LPA"
+  },
+  "linkedin_credentials": {
+    "email": "your.linkedin@email.com",
+    "password": "YOUR_LINKEDIN_PASSWORD"
+  },
+  "match_threshold": 80,
+  "rag_top_k": 20,
+  "auto_apply": {
+    "enabled": true,
+    "require_approval": true,
+    "max_applications_per_day": 10,
+    "min_match_score": 80
+  },
+  "email_notifications": {
+    "enabled": true,
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "sender_email": "your.email@gmail.com",
+    "sender_password": "YOUR_GMAIL_APP_PASSWORD"
+  }
+}

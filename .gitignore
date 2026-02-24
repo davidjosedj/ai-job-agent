@@ -1,0 +1,41 @@
+# Credentials and sensitive data
+config.json
+*.db
+chroma_db/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Test files
+test_*.py
+linkedin_page.html
+index.html
+
+# Personal files
+resume.pdf
+
+# Local run artifacts
+*.html
+chroma_db/
+jobs.db
